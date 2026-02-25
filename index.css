@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Reset */
+body {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:  #fdf6f6;
+}
+
+/* Header*/
+header {
+    background-color: #92A8D1; /* Serenity*/
+    padding: 29px;
+    text-align: center;
+    color :white;
+}
+/* Navigation */
+nav{
+    text-align: center;
+    padding: 30px;
+    background-color:#F7CAC9; /* Rose Quartz background */
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4a4a4a;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Glow effect */
+nav ul li a:hover {
+    color: #ffffff;
+    text-shadow: 
+        0 0 5px #ffffff,
+        0 0 10px #ffffff,
+        0 0 20px #ffffff,
+        0 0 40px #ffffff;
+}
+/* Hero section */
+main {
+    padding: 80px 20px;  
+    text-align: center;
+}
+
+main p {
+    font-size: 20px;
+    max-width: 650px;
+    margin: auto;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #92A8D1;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    margin-top: 230px;
+}

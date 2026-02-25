@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Georgia', serif;
+    color: #2f4f2f;
+
+    /* Fairy forest gradient */
+    background: linear-gradient(to bottom, #d4f8c4, #a8e6a3, #81d98f, #fef6c9);
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #2e8b57;
+
+    /* soft fairy glow */
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 15px #caffbf,
+        0 0 25px #fef6c9;
+
+    margin-bottom: 40px;
+}
+
+/* Section headings */
+h2 {
+    color: #518123;
+    margin-bottom: 10px;
+    text-shadow: 0 0 6px #EBF7A9,
+                 0 0 10px #EBF7A9;
+}
+
+p {
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+/* Links */
+a {
+    color: #2e8b57;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #f4c430; /* sunlight gold */
+    text-shadow:
+        0 0 5px #fff8dc,
+        0 0 15px #ffd700,
+        0 0 25px #ffec8b;
+}
+
+
+/* Navigation */
+nav ul {
+    list-style-type: none;
+    padding: 15px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+
+    /* soft garden bar */
+    background: linear-gradient(
+        to right,
+        #caffbf,
+        #d4f8c4,
+        #fef6c9
+    );
+
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 100, 0, 0.2);
+}
+
+nav a {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav a:hover {
+    color: #f4c430;
+    text-shadow:
+        0 0 5px #fff8dc,
+        0 0 15px #ffd700,
+        0 0 25px #ffec8b;
+}
+
+
+/* Footer */
+footer {
+    margin-top: 295px;
+    padding: 40px;
+    text-align: center;
+
+    background: linear-gradient(
+        to right,
+        #fef6c9,
+        #caffbf
+    );
+
+    border-top: none;
+    font-size: 14px;
+    color: #2f4f2f;
+    border-radius: 30px;
+}
+
+footer p {
+    margin-bottom: 20px;
+}
+

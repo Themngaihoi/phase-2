@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #4B0808;
+    color: #000;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 20px;
+    font-size: 45px;
+    color: #E8E6E1;
+}
+
+nav ul {
+    list-style: none;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    background: #000;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #E8E6E1;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+nav ul li a:hover {
+    color: #4B0808;
+    text-shadow: 
+        0 0 5px #af0c0c,
+        0 0 10px #f68b8b,
+        0 0 20px #eb4141,
+        0 0 40px #ffffff;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+}
+
+.course-card {
+    background: #705832;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    flex: 1 1 300px;
+    max-width: 320px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+}
+
+main h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: whitesmoke;
+}
+
+p {
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+}
+
+footer {
+    color: #E8DEC7;
+    text-align: center;
+    padding: 15px;
+    margin-top: 70px;
+    border-top: 1px solid #333;
+    font-size: medium;
+}
